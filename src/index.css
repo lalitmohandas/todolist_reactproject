@@ -1,0 +1,87 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container{
+  height: 100%;
+  margin: auto;
+  position: relative;
+  top: 10px;
+  padding: 11px;
+  width:25%;
+  background-color: rgb(1, 112, 112);
+  color: white;
+  text-align: center;
+}
+.taskinput{
+  height: 100%;
+  width: 100%;
+  /* border: 1px solid red; */
+  display: flex;
+  justify-content: center;
+  gap:2px;
+}
+.container input{
+  width: 70%;
+  height: 30px;
+  border: none;
+  outline: none;
+  padding: 9px;
+  border-radius: 10px;
+}
+.container  button{
+  height: 30px;
+  width: 30%;
+  border: none;
+  background-color: black;
+  color: white;
+  font-size: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transform: scale(1);
+  transition: all 0.3s linear;
+}
+.container  button:active{
+  transform: scale(0.9);
+}
+.taskdata{
+  width: 100%;
+  display: grid;
+  grid-template-columns: 80% 20%;
+  grid-template-rows:40px;
+  align-items: center;
+  background-color: black;
+   margin-top: 10px;
+   border-radius: 30px;
+}
+.taskdata p{
+  justify-self: baseline;
+  margin-left: 20px;
+  text-transform: capitalize;
+}
+.taskdata i{
+  background-color: brown;
+  height: 30px;
+  width: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+    transform: scale(1);
+  transition: all 0.3s linear;
+}
+.taskdata i:active{
+  transform: scale(0.9);
+}
+.container>button{
+  margin-top: 10px;
+  height: 40px;
+  width: 100px;
+  transform: scale(1);
+  transition: all 0.3s linear;
+}
+.container>button:active{
+  transform: scale(0.9);
+}
